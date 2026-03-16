@@ -36,6 +36,5 @@ The project includes a modern Streamlit web dashboard for performing detection a
 - **Pandas**
 - **NumPy**
 
----
 
 
