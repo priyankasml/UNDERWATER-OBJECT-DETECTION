@@ -1,0 +1,11 @@
+path: C:/Users/User/Downloads/Underwater-object-detection-dataset-main/Underwater-object-detection-dataset-main
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: holothurian
+  1: echinus
+  2: scallop
+  3: starfish
